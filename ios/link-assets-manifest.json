@@ -1,0 +1,21 @@
+{
+  "migIndex": 1,
+  "data": [
+    {
+      "path": "assets/fonts/IBMPlexSans-Bold.ttf",
+      "sha1": "17a38181e9198f227b6e589ff6f581a77cc1c5c2"
+    },
+    {
+      "path": "assets/fonts/IBMPlexSans-Medium.ttf",
+      "sha1": "f79ecb6b78fc8ce168f0ed4baea513535d064d99"
+    },
+    {
+      "path": "assets/fonts/IBMPlexSans-Regular.ttf",
+      "sha1": "9efeb7c0b457a4a0acbbfa3b384e3a95b47c8db8"
+    },
+    {
+      "path": "assets/fonts/IBMPlexSans-SemiBold.ttf",
+      "sha1": "6b0bab5650147a9ffd4dcd993a9a7c8e4e269631"
+    }
+  ]
+}
